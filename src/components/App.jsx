@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { Legend } from "./map/Legend";
 import LeafletMap from "./map/LeafletMap";
 import Navbar from "./header/Navbar";
 
@@ -106,6 +107,7 @@ export default function App() {
                     onClick={onTriggerClearInput}
                     isLoading={mapLoading}
                 />
+                {!mapLoading && <Legend />}
             </div>
         </div>
     );
