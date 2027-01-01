@@ -19,6 +19,7 @@ p {
 }
 
 #recurse-map {
+    position: relative;
     height: 80vh;
 }
 
